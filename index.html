@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <title>Flip a Coin</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+    <meta name="description" content="Flip a coin online with our free, random coin toss simulator. Get instant heads or tails results to make quick decisions, settle disputes, or test your luck.">
+    <link rel="preload" href="./assets/fonts/inter-v12-latin-regular.woff2" as="font" crossorigin type="font/woff2">
+    <link rel="preload" href="./assets/fonts/inter-v12-latin-500.woff2" as="font" crossorigin type="font/woff2">
+    <link rel="preload" href="./assets/fonts/inter-v12-latin-600.woff2" as="font" crossorigin type="font/woff2">
+    <link rel="preload" href="./assets/fonts/inter-v12-latin-800.woff2" as="font" crossorigin type="font/woff2">
+    <script type="text/javascript">
+        window._ = document.getElementById.bind(document);
+        window.$ = document.querySelector.bind(document);
+        window.$$ = document.querySelectorAll.bind(document);
+        window.defaultSystem = "imperial";
+        localStorage.setItem("theme", "light");
+    </script>
+    <link rel="stylesheet" href="./assets/css/main.min.css" />
+    <script src="./assets/js/all-calculators.js" defer></script>
+</head>
+<body style="background-color: transparent !important; min-height: 0 !important">
+
+<div style="width: 100%;">
+    <div style="width:350px;float:left;padding: 15px;">
+        <div class="calculator-settings">
+            <div class="calculator-setting" id="calculator_form">
+                <div class="calculator-content col">
+                
+                	<div class="calculator-content__geometry">
+                		<div id="coin" class="coin">
+                			<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" fill="#F5F3FF" />
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" stroke="#C4B5FD" />
+                	<rect x="12.5" y="12.5" width="103" height="103" rx="51.5" stroke="#C4B5FD" stroke-dasharray="8 8" />
+                	<path d="M48.062 68V59.2727H49.6429V62.9673H53.687V59.2727H55.2722V68H53.687V64.2926H49.6429V68H48.062ZM56.9917 68V59.2727H62.6678V60.598H58.5726V62.9673H62.3738V64.2926H58.5726V66.6747H62.7019V68H56.9917ZM65.4015 68H63.714L66.7864 59.2727H68.7381L71.8148 68H70.1273L67.7963 61.0625H67.7282L65.4015 68ZM65.4569 64.5781H70.0591V65.848H65.4569V64.5781ZM75.9217 68H72.9643V59.2727H75.9814C76.8478 59.2727 77.5922 59.4474 78.2143 59.7969C78.8393 60.1435 79.3194 60.642 79.6547 61.2926C79.9899 61.9432 80.1575 62.7216 80.1575 63.6278C80.1575 64.5369 79.9885 65.3182 79.6504 65.9716C79.3152 66.625 78.8308 67.1264 78.1973 67.4759C77.5666 67.8253 76.8081 68 75.9217 68ZM74.5453 66.6321H75.845C76.4529 66.6321 76.96 66.5213 77.3663 66.2997C77.7725 66.0753 78.0779 65.7415 78.2825 65.2983C78.487 64.8523 78.5893 64.2955 78.5893 63.6278C78.5893 62.9602 78.487 62.4062 78.2825 61.9659C78.0779 61.5227 77.7754 61.1918 77.3748 60.973C76.9771 60.7514 76.4828 60.6406 75.8919 60.6406H74.5453V66.6321Z" fill="#8B5CF6" />
+                </svg>
+                		</div>
+                		<div id="head" class="hidden">
+                			<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" fill="#F5F3FF" />
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" stroke="#C4B5FD" />
+                	<rect x="12.5" y="12.5" width="103" height="103" rx="51.5" stroke="#C4B5FD" stroke-dasharray="8 8" />
+                	<path d="M48.062 68V59.2727H49.6429V62.9673H53.687V59.2727H55.2722V68H53.687V64.2926H49.6429V68H48.062ZM56.9917 68V59.2727H62.6678V60.598H58.5726V62.9673H62.3738V64.2926H58.5726V66.6747H62.7019V68H56.9917ZM65.4015 68H63.714L66.7864 59.2727H68.7381L71.8148 68H70.1273L67.7963 61.0625H67.7282L65.4015 68ZM65.4569 64.5781H70.0591V65.848H65.4569V64.5781ZM75.9217 68H72.9643V59.2727H75.9814C76.8478 59.2727 77.5922 59.4474 78.2143 59.7969C78.8393 60.1435 79.3194 60.642 79.6547 61.2926C79.9899 61.9432 80.1575 62.7216 80.1575 63.6278C80.1575 64.5369 79.9885 65.3182 79.6504 65.9716C79.3152 66.625 78.8308 67.1264 78.1973 67.4759C77.5666 67.8253 76.8081 68 75.9217 68ZM74.5453 66.6321H75.845C76.4529 66.6321 76.96 66.5213 77.3663 66.2997C77.7725 66.0753 78.0779 65.7415 78.2825 65.2983C78.487 64.8523 78.5893 64.2955 78.5893 63.6278C78.5893 62.9602 78.487 62.4062 78.2825 61.9659C78.0779 61.5227 77.7754 61.1918 77.3748 60.973C76.9771 60.7514 76.4828 60.6406 75.8919 60.6406H74.5453V66.6321Z" fill="#8B5CF6" />
+                </svg>
+                		</div>
+                		<div id="tail" class="hidden">
+                			<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" fill="#FDF2F8" />
+                	<rect x="0.5" y="0.5" width="127" height="127" rx="63.5" stroke="#F9A8D4" />
+                	<rect x="12.5" y="12.5" width="103" height="103" rx="51.5" stroke="#F9A8D4" stroke-dasharray="8 8" />
+                	<path d="M51.657 60.598V59.2727H58.62V60.598H55.9226V68H54.3544V60.598H51.657ZM60.0284 68H58.3409L61.4134 59.2727H63.3651L66.4418 68H64.7543L62.4233 61.0625H62.3551L60.0284 68ZM60.0838 64.5781H64.6861V65.848H60.0838V64.5781ZM69.1722 59.2727V68H67.5913V59.2727H69.1722ZM70.8842 68V59.2727H72.4652V66.6747H76.3089V68H70.8842Z" fill="#EC4899" />
+                </svg>
+                		</div>
+                	</div>
+                </div>
+                <style>
+                
+                    @keyframes flip {
+                        0% {
+                            transform: rotateX(0deg);
+                        }
+                        50% {
+                            transform: rotateX(180deg);
+                        }
+                        100% {
+                            transform: rotateX(360deg);
+                        }
+                    }
+                
+                    .coin.flipping {
+                        animation: flip 0.4s linear infinite;
+                    }
+                </style>
+                <div class="calculator-content calculator-content--gray calculator-content--footer calculator-content--small row  "
+                	>
+                
+                
+                
+                
+                	<button class="button button--white ml-auto"
+                		onclick="additionalCalculate(this); animateElements();"
+                		data-action="additionalCalculate" id="additional-action-button">Reset</button>
+                
+                	<button class="button button--primary  ml-auto "
+                		onclick="calculate(this); animateElements();" data-action="calculate"
+                		id="action-button">Flip the Coin</button>
+                </div>
+                
+                
+                
+                
+                
+                
+                <script type="text/javascript" src="./assets/js/calculator.js" defer></script>
+            </div>
+        </div>
+    </div>
+    <div style="float:left;padding: 15px; overflow: scroll;">
+        <div class="calculator-result calculator-result--error col" id="error-box">
+        	<div class="row">
+        		<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        	<path fill-rule="evenodd" clip-rule="evenodd" d="M10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18ZM8.70711
+        						7.29289C8.31658 6.90237 7.68342 6.90237 7.29289 7.29289C6.90237 7.68342 6.90237 8.31658 7.29289 8.70711L8.58579 10L7.29289 11.2929C6.90237 11.6834 6.90237 12.3166 7.29289
+        						12.7071C7.68342 13.0976 8.31658 13.0976 8.70711 12.7071L10 11.4142L11.2929 12.7071C11.6834 13.0976 12.3166 13.0976 12.7071 12.7071C13.0976 12.3166 13.0976 11.6834 12.7071
+        						11.2929L11.4142 10L12.7071 8.70711C13.0976 8.31658 13.0976 7.68342 12.7071 7.29289C12.3166 6.90237 11.6834 6.90237 11.2929 7.29289L10 8.58579L8.70711 7.29289Z" fill="#F87171" class="dark:fill-red-200"></path>
+        </svg>
+        		<p class="calculator-error__title">There was an error with your calculation.</p>
+        	</div>
+        	<div class="col" id="error-list"></div>
+        </div>        <span id="calculator_result"><div class="calculator-result col">
+	<div class="result-table__wrapper"> 
+		<table class="result-table">
+			<thead class="dark">
+				<tr>
+					<th class="dark indigo" colspan="2">Heads and Tails</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<th>Heads</th>
+					<td><span id="heads_volume">0</span></td>
+				</tr>
+				<tr>
+					<th>Tails</th>
+					<td><span id="tails_volume">0</span></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</div></span>
+    </div>
+</div>
+
+<script async src="./assets/js/lib/math.min.js"></script>
+<script defer src="./assets/js/functions.js"></script>
+
+</body>
+</html>
